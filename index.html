@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starter Pokémon Poll</title>
+    <style>
+        /* Basic CSS for presentation */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1 {
+            color: #CC0000; /* Pokémon Red-like color */
+        }
+        .poll-container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .pokemon-option {
+            display: flex; /* Aligns image and text side-by-side */
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .pokemon-option:hover {
+            background-color: #e9e9e9;
+        }
+        .pokemon-thumbnail {
+            width: 50px; /* Small thumbnail size */
+            height: 50px;
+            margin-right: 15px;
+            border-radius: 50%; /* Makes the image circular */
+            object-fit: cover; /* Ensures the image covers the area nicely */
+            border: 2px solid #3b4cca; /* Pokémon Blue-like color */
+        }
+        .submit-btn {
+            background-color: #3b4cca; /* Blue */
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #2a3aa8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="poll-container">
+    <h1>Welcome, Pokémon Trainer!</h1>
+    <p>Please select your favorite starter Pokémon of all time:</p>
+
+    <form action="#" method="post">
+        
+        <div class="pokemon-option">
+            <input type="radio" id="bulbasaur" name="starter" value="Bulbasaur" required>
+            <label for="bulbasaur">
+                <img src="YOUR_BULBASAUR_IMG_URL" alt="Bulbasaur" class="pokemon-thumbnail">
+                Bulbasaur (Gen I)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="chikorita" name="starter" value="Chikorita">
+            <label for="chikorita">
+                <img src="YOUR_CHIKORITA_IMG_URL" alt="Chikorita" class="pokemon-thumbnail">
+                Chikorita (Gen II)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="treecko" name="starter" value="Treecko">
+            <label for="treecko">
+                <img src="YOUR_TREECKO_IMG_URL" alt="Treecko" class="pokemon-thumbnail">
+                Treecko (Gen III)
+            </label>
+        </div>
+        
+        <div class="pokemon-option">
+            <input type="radio" id="turtwig" name="starter" value="Turtwig">
+            <label for="turtwig">
+                <img src="YOUR_TURTWIG_IMG_URL" alt="Turtwig" class="pokemon-thumbnail">
+                Turtwig (Gen IV)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="snivy" name="starter" value="Snivy">
+            <label for="snivy">
+                <img src="YOUR_SNIVY_IMG_URL" alt="Snivy" class="pokemon-thumbnail">
+                Snivy (Gen V)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="chespin" name="starter" value="Chespin">
+            <label for="chespin">
+                <img src="YOUR_CHESPIN_IMG_URL" alt="Chespin" class="pokemon-thumbnail">
+                Chespin (Gen VI)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="rowlet" name="starter" value="Rowlet">
+            <label for="rowlet">
+                <img src="YOUR_ROWLET_IMG_URL" alt="Rowlet" class="pokemon-thumbnail">
+                Rowlet (Gen VII)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="grookey" name="starter" value="Grookey">
+            <label for="grookey">
+                <img src="YOUR_GROOKEY_IMG_URL" alt="Grookey" class="pokemon-thumbnail">
+                Grookey (Gen VIII)
+            </label>
+        </div>
+
+        <div class="pokemon-option">
+            <input type="radio" id="sprigatito" name="starter" value="Sprigatito">
+            <label for="sprigatito">
+                <img src="YOUR_SPRIGATITO_IMG_URL" alt="Sprigatito" class="pokemon-thumbnail">
+                Sprigatito (Gen IX)
+            </label>
+        </div>
+        
+        <button type="submit" class="submit-btn">Cast Your Vote!</button>
+    </form>
+</div>
+
+</body>
+</html>
